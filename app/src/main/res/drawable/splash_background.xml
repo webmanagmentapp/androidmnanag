@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/offline_background_gradient_start"
+                android:endColor="@color/offline_background_gradient_end"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Logo centered in the screen with slight padding -->
+    <item
+        android:width="180dp"
+        android:height="180dp"
+        android:drawable="@drawable/ic_launcher"
+        android:gravity="center" />
+    
+    <!-- App name at the bottom -->
+    <item android:bottom="80dp" android:gravity="bottom|center_horizontal">
+        <bitmap
+            android:src="@drawable/splash_text"
+            android:gravity="bottom|center_horizontal" />
+    </item>
+</layer-list>

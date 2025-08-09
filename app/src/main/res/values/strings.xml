@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Management</string>
+    
+    <!-- Splash Screen -->
+    <string name="app_logo_description">App Logo</string>
+    
+    <!-- Offline Screen -->
+    <string name="no_internet_message">Connection Lost</string>
+    <string name="no_internet_subtitle">Please check your internet connection and try again</string>
+    <string name="retry_button_text">Try Again</string>
+    <string name="no_internet_icon_description">No Internet Connection Icon</string>
+    
+    <!-- Loading Screen -->
+    <string name="loading_message">Loading content…</string>
+</resources>

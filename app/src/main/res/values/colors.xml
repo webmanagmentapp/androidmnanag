@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#64B5F6</color>
+    <color name="accent">#00C853</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Splash screen colors -->
+    <color name="splash_background">#0A1929</color>
+    
+    <!-- Offline screen colors -->
+    <color name="offline_background">#0A1929</color>
+    <color name="offline_background_gradient_start">#0A1929</color>
+    <color name="offline_background_gradient_end">#102C44</color>
+    <color name="offline_text">#FFFFFF</color>
+    <color name="offline_subtitle">#90CAF9</color>
+    <color name="retry_button_background">#00C853</color>
+    <color name="retry_button_ripple">#69F0AE</color>
+    <color name="offline_card_background">#102C44</color>
+    <color name="offline_icon_color">#2196F3</color>
+    <color name="offline_icon_pulse">#64B5F6</color>
+</resources>
